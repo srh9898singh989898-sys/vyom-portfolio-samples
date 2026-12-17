@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VYOM Portfolio Samples</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #0a0e17; color: #e0e0e0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 40px 20px; }
+    h1 { font-size: 2.5rem; color: #ffb400; margin-bottom: 10px; text-align: center; }
+    .subtitle { color: #888; margin-bottom: 40px; text-align: center; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; width: 100%; max-width: 900px; }
+    .card { background: #141a26; border: 1px solid #2a3444; border-radius: 12px; padding: 24px; text-decoration: none; color: #e0e0e0; transition: transform 0.2s, border-color 0.2s; }
+    .card:hover { transform: translateY(-4px); border-color: #ffb400; }
+    .card h2 { color: #ffb400; font-size: 1.3rem; margin-bottom: 8px; }
+    .card p { color: #9aa4b2; font-size: 0.95rem; line-height: 1.5; }
+    footer { margin-top: 50px; color: #555; font-size: 0.85rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <h1>🚀 VYOM Portfolio Samples</h1>
+  <p class="subtitle">Local-first AI-powered development by Shubham Singh</p>
+  <div class="grid">
+    <a class="card" href="calculator/"><h2>🧮 Calculator</h2><p>Clean, responsive calculator built with vanilla HTML/CSS/JS.</p></a>
+    <a class="card" href="todo-react/"><h2>✅ Todo App (React)</h2><p>Modern todo list with state management and localStorage.</p></a>
+    <a class="card" href="bug-fix-demo/"><h2>🐛 Bug Fix Demo</h2><p>Before/after code examples showing systematic debugging.</p></a>
+  </div>
+  <footer>Built with VYOM — 100% local, privacy-first</footer>
+</body>
+</html>
