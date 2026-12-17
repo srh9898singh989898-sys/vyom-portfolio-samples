@@ -1,13 +1,10 @@
 # VYOM Portfolio Samples
-Hi, I am Shubh. I build and fix web applications (HTML, CSS, JavaScript, React).
-## Samples
-- **calculator/index.html** - Pure HTML/JS calculator with clean UI.
-- **todo-react/App.jsx** - React To-Do app with add/remove/complete.
-- **bug-fix-demo/index.html** - Demo of fixing layout and JS bugs.
-## Services
-- HTML/CSS/JS bug fixing (within 24 hours)
-- Landing pages and small web apps
-- React component fixes
-## Contact
-Fiverr: https://www.fiverr.com/users/ancsri9842
-GitHub: https://github.com/srh9898singh989898-sys
+Local-first, privacy-first development samples built with VYOM.
+## Live Demos
+- 🧮 **Calculator**: https://srh9898singh989898-sys.github.io/vyom-portfolio-samples/calculator/
+- ✅ **Todo App (React)**: https://srh9898singh989898-sys.github.io/vyom-portfolio-samples/todo-react/
+- 🐛 **Bug Fix Demo**: https://srh9898singh989898-sys.github.io/vyom-portfolio-samples/bug-fix-demo/
+## Main Landing Page
+https://srh9898singh989898-sys.github.io/vyom-portfolio-samples/
+## Built by
+Shubham Singh — powered by VYOM (100% local, no cloud).
